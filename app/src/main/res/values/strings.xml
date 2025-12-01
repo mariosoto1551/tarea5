@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">tarea5</string>
+    <string name="lista_de_productos">Lista de Productos</string>
+    <string name="descripci_n_del_producto_seleccionado">Descripción del producto seleccionado:</string>
+    <string name="selecciona_un_producto_para_ver_su_descripci_n">Selecciona un producto para ver su descripción</string>
+    <string name="nombre_del_producto">Nombre del Producto</string>
+    <string name="_0_00">$0.00</string>
+</resources>
